@@ -42,3 +42,9 @@ python -m venv venv
 ```powershell
   pip install -r requirements.win.txt
 ```
+
+# Как использовать
+скопируйте mp3 в папку [trains](trains)
+```powershell
+  python train.py --name Nay --steps 30000
+```

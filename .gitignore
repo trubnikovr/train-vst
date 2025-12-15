@@ -2,3 +2,5 @@ work/
 trains/
 .idea/
 venv/
+trains/*
+!trains/.gitkeep
